@@ -176,7 +176,7 @@ def page(L, r):
   <div class="bgart" aria-hidden="true">{photo("connect", "", r)}</div>
   <div class="wrap contact">
     <div class="reveal"><div class="eyebrow">{t["ct_eyebrow"]}</div><h2 id="ct-h">{t["ct_h"]}</h2><p class="intro">{t["ct_p"]}</p>
-      <div class="cta"><a class="btn btn-primary" href="mailto:marcel.wagner@w-dfs.de?subject={t["ct_subj"]}">{t["ct_mail"]} {ARROW}</a><a class="btn btn-secondary" href="tel:+491791600252">{t["ct_call"]}</a></div></div>
+      <div class="cta"><a class="btn btn-primary" href="mailto:m.wagner@stegarc.com?subject={t["ct_subj"]}">{t["ct_mail"]} {ARROW}</a><a class="btn btn-secondary" href="tel:+491791600252">{t["ct_call"]}</a></div></div>
     <dl class="reveal">{"".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in t["ct_dl"])}</dl>
   </div>
 </section>
@@ -248,7 +248,7 @@ DE = dict(lang="de", meta={"type": "home", "title": "ERP-Transformation, Sonderl
        ("Wie startet eine Zusammenarbeit?", "Mit einem kostenfreien Erstgespräch. Danach schlage ich einen kompakten Einstieg vor, meist einen Workshop mit klarem Ergebnis.", "Mit einem kostenfreien Erstgespräch und danach meist einem Workshop mit klarem Ergebnis.")],
   ct_eyebrow="Kontakt", ct_h="Erzählen Sie mir, woran es gerade hakt.", ct_p="ERP-Entscheidung, laufendes Projekt, Sonderanforderung oder KI-Idee: Ich melde mich mit einem Vorschlag für ein erstes, kostenfreies Gespräch.",
   ct_subj="Anfrage%20%C3%BCber%20die%20Website", ct_mail="E-Mail schreiben", ct_call="Anrufen",
-  ct_dl=[("Name", "Marcel Wagner"), ("E-Mail", '<a href="mailto:marcel.wagner@w-dfs.de">marcel.wagner@w-dfs.de</a>'), ("Mobil", '<a href="tel:+491791600252">0179 1600252</a>'), ("Anschrift", "Eichendorffstr. 38, 75031 Eppingen")])
+  ct_dl=[("Name", "Marcel Wagner"), ("E-Mail", '<a href="mailto:m.wagner@stegarc.com">m.wagner@stegarc.com</a>'), ("Mobil", '<a href="tel:+491791600252">0179 1600252</a>'), ("Anschrift", "Eichendorffstr. 38, 75031 Eppingen")])
 
 EN = dict(lang="en", meta={"type": "home", "title": "ERP transformation, custom solutions and AI · Marcel Wagner – STEGARC",
   "description": "Premium B2B consulting for ERP transformation: SAP S/4HANA, Microsoft Dynamics, Oracle, cutover and go-live, custom solutions and AI. More than 20 years of experience.", "alt": "index.html"},
@@ -316,7 +316,7 @@ EN = dict(lang="en", meta={"type": "home", "title": "ERP transformation, custom 
        ("How does working together start?", "With a free first call. Then I propose a compact start, usually a workshop with a clear result.", "With a free first call, usually followed by a workshop with a clear result.")],
   ct_eyebrow="Contact", ct_h="Tell me where things are stuck.", ct_p="An ERP decision, a running project, a special requirement or an AI idea: I will get back to you with a proposal for a first, free conversation.",
   ct_subj="Enquiry%20via%20the%20website", ct_mail="Send an e-mail", ct_call="Call",
-  ct_dl=[("Name", "Marcel Wagner"), ("E-mail", '<a href="mailto:marcel.wagner@w-dfs.de">marcel.wagner@w-dfs.de</a>'), ("Mobile", '<a href="tel:+491791600252">+49 179 1600252</a>'), ("Address", "Eichendorffstr. 38, 75031 Eppingen, Germany")])
+  ct_dl=[("Name", "Marcel Wagner"), ("E-mail", '<a href="mailto:m.wagner@stegarc.com">m.wagner@stegarc.com</a>'), ("Mobile", '<a href="tel:+491791600252">+49 179 1600252</a>'), ("Address", "Eichendorffstr. 38, 75031 Eppingen, Germany")])
 
 
 DE.update(dash_alt="Illustration: Laptop mit einem Dashboard aus Diagrammen, daneben Symbole für Daten, Cloud und KI", 
